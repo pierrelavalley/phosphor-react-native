@@ -44,7 +44,37 @@ const componentNameMap = {
 };
 
 // Some duotone colors do not have a color and opacity
-const duotoneEscape = ['cell-signal-none', 'wifi-none'];
+const duotoneEscape = [
+  'cell-signal-none',
+  'wifi-none',
+  'baby-bath',
+  'baby-bed',
+  'baby-chair',
+  'balcony',
+  'barbecue',
+  'beach-games',
+  'chalet',
+  'comics',
+  'diaper',
+  'dishwasher',
+  'dot-alt',
+  'dots-three-alt',
+  'dots-three-vertical-alt',
+  'dryer',
+  'freezer',
+  'fridge',
+  'gdc-logo',
+  'jacuzzi',
+  'linens',
+  'paid-parking',
+  'play-circle-alt',
+  'question-message',
+  'ski-room',
+  'smiley-add',
+  'sunbed',
+  'swing',
+  'tree-palm-alt',
+];
 
 const srcDir = path.join(__dirname, '../src');
 
